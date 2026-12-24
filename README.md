@@ -10,4 +10,4 @@ A standalone Windows desktop utility for Android flashing, unbricking, ADB deblo
 - **Zero-Clutter Portable `.exe`:** Self-contained Windows executable that runs without leaving extra folders behind.
 
 ## Download
-Grab the latest standalone **`LegacyAndroidKit.exe`** from the [Releases](https://github.com) page.
+Grab the latest standalone **`LegacyAndroidKit.exe (v.2.0.0) or LegacyAndroidKit.AppImage (v.3.0.0) `** from the [Releases](https://github.com) page.
